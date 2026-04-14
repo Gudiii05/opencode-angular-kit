@@ -1,0 +1,7 @@
+{
+  "instructions": [
+    ".opencode/AGENTS.md",
+    "https://angular.dev/assets/ai/llm-instructions.md"
+  ],
+  "$schema": "https://opencode.ai/config.schema.json"
+}
