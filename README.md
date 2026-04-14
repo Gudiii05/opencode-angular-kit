@@ -9,17 +9,17 @@ A focused rule pack for OpenCode that improves Angular code generation quality w
 ## Quick Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/opencode-angular-kit/opencode-angular-kit/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Gudiii05/opencode-angular-kit/main/install.sh | bash
 ```
 
 Optional flags:
 
 ```bash
 # Copy AGENTS.md into your current project folder too
-curl -fsSL https://raw.githubusercontent.com/opencode-angular-kit/opencode-angular-kit/main/install.sh | bash -s -- --local
+curl -fsSL https://raw.githubusercontent.com/Gudiii05/opencode-angular-kit/main/install.sh | bash -s -- --local
 
 # Test actions without writing files
-curl -fsSL https://raw.githubusercontent.com/opencode-angular-kit/opencode-angular-kit/main/install.sh | bash -s -- --dry-run
+curl -fsSL https://raw.githubusercontent.com/Gudiii05/opencode-angular-kit/main/install.sh | bash -s -- --dry-run
 
 # Install from a fork or a different branch
 curl -fsSL https://raw.githubusercontent.com/YOUR_ORG/opencode-angular-kit/main/install.sh | bash -s -- --repo YOUR_ORG/opencode-angular-kit --branch main

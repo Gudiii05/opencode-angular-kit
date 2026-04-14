@@ -2,7 +2,7 @@
 set -euo pipefail
 
 VERSION="1.0.0"
-DEFAULT_REPO="opencode-angular-kit/opencode-angular-kit"
+DEFAULT_REPO="Gudiii05/opencode-angular-kit"
 REPO="${OPENCODE_ANGULAR_KIT_REPO:-$DEFAULT_REPO}"
 BRANCH="${OPENCODE_ANGULAR_KIT_BRANCH:-main}"
 DRY_RUN=false
@@ -94,7 +94,7 @@ if [ "$OS" = "unsupported" ]; then
   exit 1
 fi
 
-if ! command -v curl >/dev/null 2>&1; then
+if ! command -v curl >/dev/null 2>&1 && [ "$DRY_RUN" = false ]; then
   log "curl is required but not installed."
   exit 1
 fi
