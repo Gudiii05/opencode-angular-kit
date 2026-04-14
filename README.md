@@ -115,7 +115,7 @@ cp skills/*.md ~/.config/opencode/skills/
 
 ## Spanish Translation
 
-Resumen rapido en espanol:
+Resumen rapido en español:
 
 - Este repositorio mejora como OpenCode genera Angular.
 - Prioriza Angular moderno: signals, control flow nativo, standalone, rutas lazy y formularios tipados.
